@@ -18,7 +18,10 @@ Welcome to the Proyecto-CAL-Georffrey wiki!
 * Minutas IV, V
 * Carta de aprobación de la I Iteración.
 3. Iteración 2
+* Desarrollo del SAD
 * Programación de la creación de la boleta.
 * Programación de modificar y ver mis boletas.
 * Cancelar boletas.
-Programación de aprobar boletas
+* Programación de aprobar boletas
+* Carta de aprobación de la segunda Iteración.
+* Minuta VI
