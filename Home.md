@@ -25,3 +25,4 @@ Welcome to the Proyecto-CAL-Georffrey wiki!
 * Programación de aprobar boletas
 * Carta de aprobación de la segunda Iteración.
 * Minuta VI
+* Mejoras de validaciones de la Iteración I. 
