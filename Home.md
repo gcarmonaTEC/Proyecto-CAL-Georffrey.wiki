@@ -1,6 +1,7 @@
 Welcome to the Proyecto-CAL-Georffrey wiki!
 
-- Visión del proyecto.
+- Primera entrega
+-  Visión del proyecto.
 - Minutas I, II, III.
 - Carta de aprobación del proyecto. 
 - Carta de aprobación de prototipos.
