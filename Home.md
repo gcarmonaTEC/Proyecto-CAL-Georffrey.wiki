@@ -16,4 +16,4 @@ Welcome to the Proyecto-CAL-Georffrey wiki!
 * Programación del Login (Perfil Estudiante y Administrador)
 * Programación de Ver mi cuenta (Administrador y Estudiante)
 * Minutas IV, V
-- Carta de aprobación de la I Iteración.
+* Carta de aprobación de la I Iteración.
