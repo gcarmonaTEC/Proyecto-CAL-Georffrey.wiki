@@ -1,11 +1,11 @@
 Welcome to the Proyecto-CAL-Georffrey wiki!
 
 1. Primera entrega
-1. Visión del proyecto.
-1. Minutas I, II, III.
-1. Carta de aprobación del proyecto. 
-1. Carta de aprobación de prototipos.
-1. Arreglos en el prototipo.
+-Visión del proyecto.
+-Minutas I, II, III.
+-Carta de aprobación del proyecto. 
+-Carta de aprobación de prototipos.
+-Arreglos en el prototipo.
 - Desarrollo del SAD
 - Programación de la gestión de Aulas.
 - Programación de Rechazar Solicitud.(Admin)
