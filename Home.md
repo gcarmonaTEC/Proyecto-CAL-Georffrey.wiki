@@ -17,3 +17,8 @@ Welcome to the Proyecto-CAL-Georffrey wiki!
 * Programación de Ver mi cuenta (Administrador y Estudiante)
 * Minutas IV, V
 * Carta de aprobación de la I Iteración.
+3. Iteración 2
+* Programación de la creación de la boleta.
+* Programación de modificar y ver mis boletas.
+* Cancelar boletas.
+Programación de aprobar boletas
