@@ -1,6 +1,6 @@
 Welcome to the Proyecto-CAL-Georffrey wiki!
 
-# 1. Primera entrega
+1. Primera entrega
 1. Visión del proyecto.
 1. Minutas I, II, III.
 1. Carta de aprobación del proyecto. 
